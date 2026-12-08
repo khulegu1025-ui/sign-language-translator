@@ -1,0 +1,8 @@
+Motion model report (2026-12-08 17:41:52)
+Protocol: leave-session-out (2 sessions, 2 folds)
+
+     class precision  recall     f1      n
+     HELLO     1.000   1.000  1.000      5
+ THANK-YOU     0.000   0.000  0.000      0
+       YES     0.000   0.000  0.000      0
+  accuracy    1.0000   macro-F1 0.3333   n=5

@@ -1,0 +1,64 @@
+{
+ "type": "motion",
+ "trained": "2026-12-08 17:41:52",
+ "classes": [
+  "HELLO",
+  "THANK-YOU",
+  "YES"
+ ],
+ "counts": {
+  "HELLO": 10,
+  "THANK-YOU": 5,
+  "YES": 5
+ },
+ "skipped_files": [],
+ "protocol": "leave-session-out (2 sessions, 2 folds)",
+ "metrics": {
+  "accuracy": 1.0,
+  "macro_f1": 0.3333333333333333,
+  "n": 5,
+  "per_class": {
+   "HELLO": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 5
+   },
+   "THANK-YOU": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "YES": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   }
+  },
+  "confusion": [
+   [
+    5,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "labels": [
+   "HELLO",
+   "THANK-YOU",
+   "YES"
+  ]
+ },
+ "top_confusions": []
+}

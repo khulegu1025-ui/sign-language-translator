@@ -1,0 +1,14 @@
+# environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# recorded training data (landmark recordings) stays on this computer
+data/
+backup_original_2026-12-08/data/
+
+# personal files, created on first use
+settings.json
+history.txt
+*.log

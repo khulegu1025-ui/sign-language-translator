@@ -1,0 +1,85 @@
+Benchmark: original vs new pipeline (held-out blocks of the original dataset)
+generated 2026-12-08 17:23:40
+
+Frame-level accuracy (blocked 5-fold CV):
+  clean      original  98.62%   new  98.93%
+  natural    original  78.55%   new  98.66%
+  left hand  original  47.31%   new  98.55%
+
+End-to-end typing on simulated fingerspelling (character error rate, lower is better):
+  steady (rot +-5deg, right hand, hold 2.0 s)      original CER  64.3% (words exact   0.0%)   new CER   3.6% (words exact  82.5%)
+      e.g. original: ["RDKBDC -> 'K'", "CQGNLJ -> 'Nj'"]   new: ["RDKBDC -> 'Rdkbdc'", "CQGNLJ -> 'Cqgnl'"]
+  natural (rot +-20deg, tilt +-15deg, hold 2.0 s)  original CER  83.4% (words exact   0.0%)   new CER   5.0% (words exact  77.5%)
+      e.g. original: ["JMJFM -> 'Jf'", "XLOZ -> ''"]   new: ["JMJFM -> 'Mfm'", "XLOZ -> 'Xloz'"]
+  natural, left hand                               original CER 100.0% (words exact   0.0%)   new CER   4.6% (words exact  77.5%)
+      e.g. original: ["DKHD -> ''", "YTLFMD -> ''"]   new: ["DKHD -> 'Dkhd'", "YTLFMD -> 'Ytlfmd'"]
+  natural, faster (hold 1.0 s)                     original CER  99.5% (words exact   0.0%)   new CER   7.1% (words exact  70.0%)
+      e.g. original: ["MPLHB -> ''", "EJQFK -> ''"]   new: ["MPLHB -> 'Mplhb'", "EJQFK -> 'Eqfk'"]
+  natural, jittery landmarks (noise x2.5)          original CER  83.6% (words exact   0.0%)   new CER   7.7% (words exact  65.0%)
+      e.g. original: ["ANIBS -> 'N'", "CKCF -> ''"]   new: ["ANIBS -> 'Anibs'", "CKCF -> 'Ckcf'"]
+
+Per-class (natural variation) - original:
+     class precision  recall     f1      n
+         A     0.843   0.750  0.794    100
+         B     0.670   0.690  0.680    100
+         C     0.778   0.910  0.839    100
+         D     0.787   0.700  0.741    100
+       DEL     0.859   0.610  0.713    100
+         E     0.989   0.870  0.926    100
+     ENTER     1.000   0.750  0.857    100
+         F     0.644   0.670  0.657    100
+         G     0.917   0.880  0.898    100
+         H     0.989   0.930  0.959    100
+         I     0.662   0.510  0.576    100
+         J     0.603   0.910  0.725    100
+         K     0.770   0.870  0.817    100
+         L     0.949   0.750  0.838    100
+         M     0.390   0.830  0.530    100
+         N     1.000   0.980  0.990    100
+         O     0.989   0.860  0.920    100
+         P     0.969   0.950  0.960    100
+         Q     0.951   0.980  0.966    100
+         R     0.679   0.740  0.708    100
+         S     0.661   0.840  0.740    100
+     SPACE     0.962   0.760  0.849    100
+         T     0.791   0.680  0.731    100
+         U     0.704   0.760  0.731    100
+         V     0.844   0.540  0.659    100
+         W     0.816   0.710  0.759    100
+         X     0.750   0.840  0.792    100
+         Y     1.000   0.690  0.817    100
+         Z     0.719   0.820  0.766    100
+  accuracy    0.7855   macro-F1 0.7909   n=2900
+
+Per-class (natural variation) - new:
+     class precision  recall     f1      n
+         A     1.000   1.000  1.000    100
+         B     0.935   1.000  0.966    100
+         C     0.913   0.950  0.931    100
+         D     1.000   1.000  1.000    100
+       DEL     0.971   1.000  0.985    100
+         E     0.990   1.000  0.995    100
+     ENTER     1.000   1.000  1.000    100
+         F     1.000   0.980  0.990    100
+         G     1.000   1.000  1.000    100
+         H     1.000   1.000  1.000    100
+         I     0.890   0.970  0.928    100
+         J     0.978   0.880  0.926    100
+         K     1.000   1.000  1.000    100
+         L     1.000   1.000  1.000    100
+         M     1.000   0.850  0.919    100
+         N     1.000   1.000  1.000    100
+         O     0.962   1.000  0.980    100
+         P     1.000   1.000  1.000    100
+         Q     1.000   1.000  1.000    100
+         R     1.000   0.990  0.995    100
+         S     0.990   1.000  0.995    100
+     SPACE     1.000   1.000  1.000    100
+         T     1.000   1.000  1.000    100
+         U     1.000   1.000  1.000    100
+         V     1.000   1.000  1.000    100
+         W     1.000   0.990  0.995    100
+         X     1.000   1.000  1.000    100
+         Y     1.000   1.000  1.000    100
+         Z     1.000   1.000  1.000    100
+  accuracy    0.9866   macro-F1 0.9864   n=2900

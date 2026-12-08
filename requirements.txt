@@ -1,0 +1,18 @@
+# Tested on Windows 11, Python 3.11.9 (CPU only). Install with:  pip install -r requirements.txt
+# CPU-only PyTorch wheels (much smaller than the default CUDA builds on Linux):
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+mediapipe==0.10.9
+# mediapipe depends on opencv-contrib-python, which already provides cv2 (do not also install
+# opencv-python: two packages providing cv2 can conflict)
+opencv-contrib-python==4.13.0.92
+protobuf==3.20.3
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.0
+joblib==1.5.3
+matplotlib==3.10.9
+pillow==12.2.0
+torch==2.15.0
+pyttsx3==2.99
+pywin32==312; sys_platform == "win32"
